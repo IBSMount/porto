@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portofolio pribadi Ghozi Mudhaffar — Siswa kelas XII SMAIT Istiqamah Balikpapan, Creative Editor, AI Enthusiast & Developer.">
+  <title>Ghozi Mudhaffar — Portofolio &amp; CV Digital</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Langsung ke konten utama</a>
+
+  <div class="page-frame" id="top">
+    <!-- Floating Pill Navbar -->
+    <header class="site-header" id="site-header">
+      <nav class="navbar" aria-label="Navigasi utama">
+        <a href="#top" class="brand-logo" aria-label="Ghozi Mudhaffar, kembali ke atas">
+          Ghozi<span class="brand-dot" aria-hidden="true">.</span>
+        </a>
+
+        <div class="nav-pill" id="nav-menu">
+          <ul class="nav-links" role="list">
+            <li><a href="#tentang" class="nav-link" data-section="tentang">Tentang</a></li>
+            <li><a href="#keahlian" class="nav-link" data-section="keahlian">Keahlian</a></li>
+            <li><a href="#proyek" class="nav-link" data-section="proyek">Proyek</a></li>
+            <li><a href="#kontak" class="nav-link" data-section="kontak">Kontak</a></li>
+          </ul>
+          <a href="assets/CV_Ghozi.pdf" download="CV_Ghozi.pdf" class="btn btn-pill-sm mobile-cv-btn">
+            Unduh CV
+          </a>
+        </div>
+
+        <div class="nav-actions">
+          <a href="assets/CV_Ghozi.pdf" download="CV_Ghozi.pdf" class="btn btn-white btn-nav-cv">
+            Unduh CV
+          </a>
+          <button
+            type="button"
+            class="nav-toggle"
+            id="nav-toggle"
+            aria-label="Buka menu navigasi"
+            aria-expanded="false"
+            aria-controls="nav-menu"
+          >
+            <span class="hamburger-line" aria-hidden="true"></span>
+            <span class="hamburger-line" aria-hidden="true"></span>
+            <span class="hamburger-line" aria-hidden="true"></span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <!-- 1. Hero Section (3-Column Editorial Layout) -->
+      <section class="hero section" id="hero" aria-labelledby="hero-title">
+        <div class="container hero-grid">
+          <!-- Left Column: Identity & CTA -->
+          <div class="hero-intro reveal">
+            <p class="eyebrow-label">01 / PORTOFOLIO</p>
+            <h1 class="hero-title" id="hero-title">Ghozi Mudhaffar</h1>
+            <p class="hero-tagline">
+              Hamba Allah | Creative Editor, AI Enthusiast &amp; Developer
+            </p>
+            <div class="hero-cta">
+              <a href="assets/CV_Ghozi.pdf" download="CV_Ghozi.pdf" class="btn btn-white">
+                <span>Unduh CV</span>
+                <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <path d="M10 3.75V13.125M10 13.125L6.25 9.375M10 13.125L13.75 9.375M4.375 16.25H15.625" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+              <a href="#proyek" class="link-arrow">
+                Lihat Karya <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Center Column: Portrait Photo with Parallax -->
+          <div class="hero-visual reveal" data-delay="120">
+            <figure class="hero-portrait-frame" id="hero-parallax">
+              <div class="hero-portrait-media">
+                <img
+                  src="assets/profile.png"
+                  alt="Foto Profil Ghozi Mudhaffar"
+                  class="hero-portrait-img"
+                  width="360"
+                  height="480"
+                >
+              </div>
+              <figcaption class="hero-portrait-caption" aria-hidden="true">
+                EDISI 2026 &mdash; BALIKPAPAN &middot; VISUAL &amp; KODE
+              </figcaption>
+            </figure>
+          </div>
+
+          <!-- Right Column: 3 Core Focus Summary -->
+          <aside class="hero-focus reveal" data-delay="220" aria-label="Fokus utama">
+            <p class="focus-heading">Fokus Utama</p>
+            <ul class="focus-list" role="list">
+              <li class="focus-item">
+                <span class="focus-dot" aria-hidden="true"></span>
+                <div>
+                  <h2 class="focus-title">Video Editing</h2>
+                  <p class="focus-desc">Penyuntingan naratif, ritme visual, dan <em>color grading</em> sinematik.</p>
+                </div>
+              </li>
+              <li class="focus-item">
+                <span class="focus-dot" aria-hidden="true"></span>
+                <div>
+                  <h2 class="focus-title">AI Prompting</h2>
+                  <p class="focus-desc">Rekayasa instruksi terstruktur untuk akselerasi ide dan kode.</p>
+                </div>
+              </li>
+              <li class="focus-item">
+                <span class="focus-dot" aria-hidden="true"></span>
+                <div>
+                  <h2 class="focus-title">Programming</h2>
+                  <p class="focus-desc">Membangun antarmuka bersih dan logika aplikasi yang fungsional.</p>
+                </div>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      <!-- 2. Tentang Saya, Pendidikan & Pengalaman (Typography Layout Without Images) -->
+      <section class="section about-section" id="tentang" aria-labelledby="tentang-title">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="eyebrow-label">02 / TENTANG SAYA</p>
+            <h2 class="section-title" id="tentang-title">Profil, Pendidikan &amp; Eksplorasi</h2>
+          </div>
+
+          <div class="about-editorial-grid">
+            <!-- Profil Singkat & Pendidikan -->
+            <div class="about-summary reveal" data-delay="80">
+              <article class="editorial-panel">
+                <h3 class="panel-label">Profil Singkat</h3>
+                <p class="about-lead">
+                  Siswa kelas XII SMAIT Istiqamah Balikpapan yang memiliki ketertarikan besar pada eksplorasi Kecerdasan Artifisial (AI), desain visual, pengembangan perangkat lunak, dan produksi video kreatif.
+                </p>
+              </article>
+
+              <article class="editorial-panel education-panel">
+                <h3 class="panel-label">Riwayat Pendidikan</h3>
+                <div class="education-entry">
+                  <div class="education-meta">
+                    <span class="education-badge">Pendidikan Menengah Atas</span>
+                  </div>
+                  <h4 class="education-school">SMAIT Istiqamah Balikpapan</h4>
+                  <p class="education-major">
+                    Kelas XII &mdash; Peminatan Matematika, Fisika, dan Informatika
+                  </p>
+                </div>
+              </article>
+            </div>
+
+            <!-- Pengalaman & Eksplorasi Karya (Daftar Bernomor 01, 02, 03) -->
+            <div class="experience-column reveal" data-delay="160">
+              <h3 class="panel-label">Pengalaman &amp; Eksplorasi Karya</h3>
+              <ol class="experience-list">
+                <li class="experience-item reveal" data-delay="180">
+                  <span class="exp-number" aria-hidden="true">01</span>
+                  <div class="exp-content">
+                    <h4 class="exp-title">Pengembangan Aplikasi Kalkulator</h4>
+                    <p class="exp-desc">
+                      Merancang dan membangun aplikasi kalkulator fungsional dengan antarmuka bersih dan logika perhitungan akurat.
+                    </p>
+                  </div>
+                </li>
+                <li class="experience-item reveal" data-delay="260">
+                  <span class="exp-number" aria-hidden="true">02</span>
+                  <div class="exp-content">
+                    <h4 class="exp-title">Pengembangan Aplikasi To-Do List (APK)</h4>
+                    <p class="exp-desc">
+                      Membuat aplikasi manajemen tugas harian untuk mencatat dan mengatur daftar aktivitas secara praktis.
+                    </p>
+                  </div>
+                </li>
+                <li class="experience-item reveal" data-delay="340">
+                  <span class="exp-number" aria-hidden="true">03</span>
+                  <div class="exp-content">
+                    <h4 class="exp-title">Produksi &amp; Editing Video Kreatif</h4>
+                    <p class="exp-desc">
+                      Mengelola penyuntingan video, <em>color grading</em>, dan efek visual untuk kebutuhan konten digital maupun film pendek.
+                    </p>
+                  </div>
+                </li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Keahlian / Skills (3 Minimalist Cards with SVG Icons) -->
+      <section class="section skills-section" id="keahlian" aria-labelledby="keahlian-title">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="eyebrow-label">03 / KEAHLIAN</p>
+            <h2 class="section-title" id="keahlian-title">Kompetensi Inti</h2>
+          </div>
+
+          <div class="skills-grid">
+            <article class="skill-card reveal" data-delay="80">
+              <div class="skill-icon-wrap" aria-hidden="true">
+                <svg class="skill-icon" viewBox="0 0 24 24" fill="none">
+                  <rect x="2.75" y="5.25" width="13.5" height="13.5" rx="2.5" stroke="currentColor" stroke-width="1.6"/>
+                  <path d="M16.25 10.25L21.25 7.25V16.75L16.25 13.75V10.25Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+                  <circle cx="7.5" cy="10" r="1.25" fill="currentColor"/>
+                </svg>
+              </div>
+              <h3 class="skill-title">Video Editing</h3>
+              <p class="skill-desc">
+                Penyuntingan video, <em>montage</em>, <em>color grading</em>, dan efek visual.
+              </p>
+            </article>
+
+            <article class="skill-card reveal" data-delay="180">
+              <div class="skill-icon-wrap" aria-hidden="true">
+                <svg class="skill-icon" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 3L14.1 8.4L19.5 10.5L14.1 12.6L12 18L9.9 12.6L4.5 10.5L9.9 8.4L12 3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+                  <path d="M18.5 15.5L19.4 17.6L21.5 18.5L19.4 19.4L18.5 21.5L17.6 19.4L15.5 18.5L17.6 17.6L18.5 15.5Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <h3 class="skill-title">AI Prompting</h3>
+              <p class="skill-desc">
+                Perancangan <em>prompt</em> terstruktur untuk produktivitas, desain, dan pengembangan kode.
+              </p>
+            </article>
+
+            <article class="skill-card reveal" data-delay="280">
+              <div class="skill-icon-wrap" aria-hidden="true">
+                <svg class="skill-icon" viewBox="0 0 24 24" fill="none">
+                  <path d="M8.5 8L4 12L8.5 16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M15.5 8L20 12L15.5 16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M13.5 5.5L10.5 18.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <h3 class="skill-title">Programming</h3>
+              <p class="skill-desc">
+                Pengembangan logika aplikasi dan pemrograman dasar berbasis web maupun desktop/mobile.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Galeri Proyek / Bukti Karya (3 Cards with 16:9 Images) -->
+      <section class="section projects-section" id="proyek" aria-labelledby="proyek-title">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="eyebrow-label">04 / BUKTI KARYA</p>
+            <h2 class="section-title" id="proyek-title">Galeri Proyek Terpilih</h2>
+          </div>
+
+          <div class="projects-grid">
+            <!-- Proyek 1 -->
+            <article class="project-card reveal" data-delay="80">
+              <div class="project-media">
+                <img
+                  src="assets/project-1.png"
+                  alt="Poster Short Movie Api Dibalik Senyum"
+                  class="project-img"
+                  loading="lazy"
+                  width="640"
+                  height="360"
+                >
+              </div>
+              <div class="project-body">
+                <p class="project-category">SHORT FILM &amp; VIDEO EDITING</p>
+                <h3 class="project-title">Short Movie &quot;Api Dibalik Senyum&quot;</h3>
+                <p class="project-desc">
+                  Produksi dan penyuntingan film pendek bertema drama remaja dengan fokus pada sinematografi, alur cerita, dan <em>color grading</em>.
+                </p>
+              </div>
+            </article>
+
+            <!-- Proyek 2 -->
+            <article class="project-card reveal" data-delay="180">
+              <div class="project-media">
+                <img
+                  src="assets/project-2.png"
+                  alt="Desain Banner Digital Welcome MPLS"
+                  class="project-img"
+                  loading="lazy"
+                  width="640"
+                  height="360"
+                >
+              </div>
+              <div class="project-body">
+                <p class="project-category">GRAPHIC &amp; POSTER DESIGN</p>
+                <h3 class="project-title">Desain Banner Digital MPLS</h3>
+                <p class="project-desc">
+                  Perancangan visual key-art dan media publikasi Masa Pengenalan Lingkungan Sekolah (MPLS) dengan gaya ilustrasi 3D dan tipografi modern.
+                </p>
+              </div>
+            </article>
+
+            <!-- Proyek 3 -->
+            <article class="project-card reveal" data-delay="280">
+              <div class="project-media">
+                <img
+                  src="assets/project-3.png"
+                  alt="Desain Poster Ilustrasi Vektor MPLS"
+                  class="project-img"
+                  loading="lazy"
+                  width="640"
+                  height="360"
+                >
+              </div>
+              <div class="project-body">
+                <p class="project-category">VECTOR &amp; ILLUSTRATION DESIGN</p>
+                <h3 class="project-title">Ilustrasi Karakter &amp; Poster MPLS</h3>
+                <p class="project-desc">
+                  Desain poster bertema pop-art vektor dengan ilustrasi karakter custom untuk kebutuhan publikasi dan identitas visual kegiatan sekolah.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Kontak (Hanya Email, Tanpa Sosmed/HP) -->
+      <section class="section contact-section" id="kontak" aria-labelledby="kontak-title">
+        <div class="container">
+          <div class="contact-card reveal">
+            <p class="eyebrow-label">05 / KONTAK</p>
+            <h2 class="contact-title" id="kontak-title">Mari Berkolaborasi</h2>
+            <p class="contact-desc">
+              Terbuka untuk diskusi proyek kreatif, penyuntingan video, maupun eksplorasi pengembangan aplikasi. Silakan hubungi langsung melalui email berikut.
+            </p>
+            <p class="contact-email-display">gmudhaf@gmail.com</p>
+
+            <div class="contact-actions">
+              <a href="mailto:gmudhaf@gmail.com" class="btn btn-white">
+                <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <rect x="2.5" y="4.5" width="15" height="11" rx="2" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M3.5 5.5L10 10.75L16.5 5.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span>Kirim Email</span>
+              </a>
+
+              <button
+                type="button"
+                class="btn btn-secondary"
+                id="copy-email-btn"
+                data-email="gmudhaf@gmail.com"
+              >
+                <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <rect x="7" y="7" width="9.5" height="9.5" rx="2" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M13 7V5.5C13 4.39543 12.1046 3.5 11 3.5H5.5C4.39543 3.5 3.5 4.39543 3.5 5.5V11C3.5 12.1046 4.39543 13 5.5 13H7" stroke="currentColor" stroke-width="1.5"/>
+                </svg>
+                <span>Salin Email</span>
+              </button>
+            </div>
+
+            <div
+              class="copy-toast"
+              id="copy-toast"
+              role="status"
+              aria-live="polite"
+              aria-atomic="true"
+            >
+              Email berhasil disalin!
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 6. Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-copy">&copy; 2026 Ghozi Mudhaffar. All rights reserved.</p>
+        <p class="footer-note">Portofolio &amp; CV Digital</p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button
+    type="button"
+    class="back-to-top"
+    id="back-to-top"
+    aria-label="Kembali ke atas halaman"
+    title="Kembali ke atas"
+  >
+    <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+      <path d="M10 15.625V4.375M10 4.375L5 9.375M10 4.375L15 9.375" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
